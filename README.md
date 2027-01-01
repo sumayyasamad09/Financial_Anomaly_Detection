@@ -28,7 +28,7 @@ hyperparameter optimization, and temporal out-of-distribution
 
 ## Dataset
 
-**Dataset:** PaySim1 Mobile Money Simulation Dataset.
+**Dataset:** Synthetic Financial Datasets for Fraud Detection
 
 The research uses a chronological subset of 20,000 transactions.
 
