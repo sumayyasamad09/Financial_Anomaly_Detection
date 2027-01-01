@@ -28,7 +28,7 @@ hyperparameter optimization, and temporal out-of-distribution
 
 ## Dataset
 
-**Dataset:** PaySim1 Mobile Money Simulation Dataset.
+**Dataset:** Synthetic Financial Datasets for Fraud Detection
 
 The research uses a chronological subset of 20,000 transactions.
 
@@ -132,8 +132,8 @@ Financial_Anomaly_Detection_GitHub/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Financial_Anomaly_Detection_GitHub
+git clone https://github.com/sumayyasamad09/Financial_Anomaly_Detection.git
+cd Financial_Anomaly_Detection
 ```
 
 Create a virtual environment:
@@ -162,9 +162,12 @@ model assets in the appropriate folders, run:
 ```bash
 streamlit run app/app.py
 ```
+## Docker Instructions:
 
-The application entry-point filename and model paths should
-be updated to match the final submitted application.
+```bash
+docker build -t financial-anomaly-detection .
+docker run -p 8501:8501 financial-anomaly-detection
+```
 
 ## Reproducibility
 
