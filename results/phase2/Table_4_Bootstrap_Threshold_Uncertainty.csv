@@ -1,0 +1,8 @@
+Metric,Value
+Primary 98th Percentile Threshold,0.59832931
+Bootstrap Confidence Interval,95%
+Lower Bound,0.58928114
+Upper Bound,0.59967035
+Transactions Within Uncertainty Interval,63
+Bootstrap Iterations,500
+Total Transactions,14007

@@ -1,0 +1,6 @@
+Comparison,Reference_Mean_Macro_F1,Baseline_Mean_Macro_F1,Mean_Difference,Wilcoxon_Statistic,Raw_P_Value,Holm_Adjusted_P_Value,Statistical_Result
+Stacking Classifier vs AdaBoost,0.8448465259540298,0.6529577218084478,0.19188880414558182,0.0,0.0625,0.3125,Not Significant
+Stacking Classifier vs CatBoost,0.8448465259540298,0.8826568406001243,-0.0378103146460947,0.0,0.0625,0.3125,Not Significant
+Stacking Classifier vs LightGBM,0.8448465259540298,0.9009829611678504,-0.0561364352138205,0.0,0.0625,0.3125,Not Significant
+Stacking Classifier vs Random Forest,0.8448465259540298,0.8915072852309093,-0.046660759276879536,1.0,0.125,0.3125,Not Significant
+Stacking Classifier vs XGBoost,0.8448465259540298,0.9008392221894577,-0.05599269623542795,0.0,0.0625,0.3125,Not Significant

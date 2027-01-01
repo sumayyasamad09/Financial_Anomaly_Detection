@@ -1,0 +1,7 @@
+Model,Pre_Tuning_PR_AUC,Post_Tuning_PR_AUC,PR_AUC_Improvement
+AdaBoost,0.7412,0.9411,0.1999
+CatBoost,0.9132,0.9261,0.0129
+LightGBM,0.8949,0.9185,0.0236
+Random Forest,0.8736,0.859,-0.0146
+Stacking,0.8453,0.9305,0.0852
+XGBoost,0.9041,0.9357,0.0316

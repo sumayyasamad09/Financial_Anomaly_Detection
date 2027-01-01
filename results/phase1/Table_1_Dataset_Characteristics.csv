@@ -1,0 +1,5 @@
+Temporal Slice,Sample Count,Feature Dimensions,Missingness Ratio (%),Mean Transaction Amount,Mean Inter-Transaction Arrival Time
+Q1,6357,20,0.0,159172.2196,0.0282
+Q2,9878,20,0.0,176999.1662,0.0181
+Q3,2987,20,0.0,190422.0889,0.0599
+Q4,778,20,0.0,170789.3232,0.2314

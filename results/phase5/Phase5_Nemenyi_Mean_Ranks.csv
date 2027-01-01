@@ -1,0 +1,7 @@
+Model,Mean_Rank
+XGBoost,1.4
+LightGBM,2.2
+Random Forest,3.0
+CatBoost,3.6
+Stacking Classifier,4.8
+AdaBoost,6.0

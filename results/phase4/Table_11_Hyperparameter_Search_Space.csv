@@ -1,0 +1,40 @@
+Model,Hyperparameter,Search Space,Optimization Trials
+Random Forest,n_estimators,100 to 500 (step=50),50
+Random Forest,max_depth,"None, 5, 8, 12, 16, 20, 25, 30",50
+Random Forest,min_samples_split,2 to 20,50
+Random Forest,min_samples_leaf,1 to 10,50
+Random Forest,max_features,"sqrt, log2, None",50
+AdaBoost,n_estimators,50 to 500 (step=25),50
+AdaBoost,learning_rate,0.01 to 2.0 (log scale),50
+XGBoost,n_estimators,100 to 500 (step=50),50
+XGBoost,max_depth,3 to 10,50
+XGBoost,learning_rate,0.01 to 0.3 (log scale),50
+XGBoost,subsample,0.6 to 1.0,50
+XGBoost,colsample_bytree,0.6 to 1.0,50
+XGBoost,min_child_weight,1 to 10,50
+XGBoost,gamma,0.0 to 5.0,50
+XGBoost,reg_lambda,0.001 to 10.0 (log scale),50
+LightGBM,n_estimators,100 to 500 (step=50),50
+LightGBM,learning_rate,0.01 to 0.3 (log scale),50
+LightGBM,num_leaves,15 to 100,50
+LightGBM,max_depth,3 to 12,50
+LightGBM,min_child_samples,5 to 50,50
+LightGBM,subsample,0.6 to 1.0,50
+LightGBM,colsample_bytree,0.6 to 1.0,50
+LightGBM,reg_lambda,0.001 to 10.0 (log scale),50
+CatBoost,iterations,100 to 500 (step=50),50
+CatBoost,depth,4 to 10,50
+CatBoost,learning_rate,0.01 to 0.3 (log scale),50
+CatBoost,l2_leaf_reg,0.1 to 10.0 (log scale),50
+CatBoost,random_strength,0.1 to 5.0,50
+CatBoost,border_count,32 to 128,50
+Stacking Classifier,cat_iterations,200 to 500 (step=100),50
+Stacking Classifier,cat_depth,4 to 6,50
+Stacking Classifier,cat_learning_rate,0.02 to 0.15 (log scale),50
+Stacking Classifier,xgb_n_estimators,100 to 300 (step=50),50
+Stacking Classifier,xgb_max_depth,3 to 7,50
+Stacking Classifier,xgb_learning_rate,0.02 to 0.2 (log scale),50
+Stacking Classifier,lgb_n_estimators,200 to 500 (step=100),50
+Stacking Classifier,lgb_num_leaves,15 to 40,50
+Stacking Classifier,lgb_learning_rate,0.02 to 0.15 (log scale),50
+Stacking Classifier,meta_C,0.01 to 10.0 (log scale),50

@@ -1,0 +1,7 @@
+Model,Training Time (Mean ± SD) in Seconds,Inference Latency (Mean ± SD) ms/1000 Samples
+Random Forest,4.3498 ± 0.9087,29.4852 ± 10.7784
+AdaBoost,2.8257 ± 1.0647,14.7025 ± 6.8810
+XGBoost,1.8836 ± 2.6552,8.0516 ± 3.4955
+LightGBM,2.3131 ± 2.6573,9.2615 ± 4.1944
+CatBoost,2.4918 ± 1.6040,0.8908 ± 0.3054
+Stacking Classifier,20.0138 ± 1.6540,31.9493 ± 9.1396
